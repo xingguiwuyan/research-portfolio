@@ -4,11 +4,12 @@ MSc Finance, HKUST (graduating Aug 2027) · seeking **part-time internships, 2�
 
 **Start here — one-page summary:** [portfolio_summary.pdf](portfolio_summary.pdf)
 
-Three work samples, built to show analytical output rather than coursework: one valuation model, one macro note, one investment memo. Each one states its own assumptions, so a reader can disagree with a number and see exactly where it came from.
+Four work samples, built to show analytical output and process discipline rather than coursework: one valuation model, one macro note, one investment memo, one reconciliation pack. Each one states its own assumptions, so a reader can disagree with a number and see exactly where it came from.
 
 | Work sample | What it shows | Format |
 |---|---|---|
 | [LiNing_2331HK_Valuation_Model.xlsx](LiNing_2331HK_Valuation_Model.xlsx) | 5-year FCFF DCF, WACC build-up, 5×5 sensitivity, trading comparables | Excel, 3 sheets |
+| [SUN_CC_Reconciliation_Sample.xlsx](SUN_CC_Reconciliation_Sample.xlsx) | Bank-to-book reconciliation of 40 transactions: VLOOKUP matching, formula-driven status, exceptions log, in-transit item; four seeded defects traced and resolved | .xlsx with SOP tab |
 | [macro_memo.pdf](macro_memo.pdf) | China PPI vs CPI and Hong Kong's imported rate path: 3 charts, 3 conclusions, monitoring list | 3-page PDF |
 | [bolivia_investment_memo.pdf](bolivia_investment_memo.pdf) | Measuring inflation in a pegged economy and sizing a two-factor hedge | 1-page PDF |
 
@@ -29,8 +30,14 @@ Three work samples, built to show analytical output rather than coursework: one 
 - Method: decompose CPI against the GDP deflator, test transmission through the parallel FX premium and reserve coverage, then size a two-factor hedge.
 - Reproduce: `python gen_bolivia_memo.py`; the [markdown version](bolivia_investment_memo.md) is ready to paste into a note.
 
+## 4. Bank-to-book reconciliation — operations sample
+- 40 bank transactions against a book ledger; the book side is deliberately broken four ways: an unrecorded bank fee (TRX-1005), an unidentified receipt parked in suspense (TRX-1016), a keying error of HK$360 (TRX-1009) and a duplicated entry (TRX-1013), plus one in-transit deposit (TRX-1041) that is book-only.
+- Matching and status are formula-driven, not typed: `VLOOKUP` against the ledger, `ABS(variance) > 0.5` as the exception test, `COUNTIF` to catch duplicates, `COUNTIF/SUMPRODUCT` roll-up on the overview tab. Change one number and the exception list re-sorts itself.
+- The exceptions log carries owner, cause, action and ageing; the SOP tab states the daily cut-off, the four-eyes check and the escalation path for items older than two days.
+- What it shows: I can build the control, not only the model — the same habit as voucher coding, two-set reconciliation and the daily cash-flow report at Shandong Yonghe Food.
+
 ## How this connects
-The three pieces are one chain: how to value a cash-flow stream (Li Ning), what discount rate a Hong Kong investor should demand and why it is imported (macro note), and what happens to that discount rate when the currency is pegged and inflation is measured badly (Bolivia).
+The first three pieces are one chain: how to value a cash-flow stream (Li Ning), what discount rate a Hong Kong investor should demand and why it is imported (macro note), and what happens to that discount rate when the currency is pegged and inflation is measured badly (Bolivia).
 
 ## Notes
 - Data: National Bureau of Statistics of China (Oct-2026 CPI/PPI release), HKMA base-rate decisions, HK GDP by quarter. Peer multiples and forward assumptions are illustrative and editable.
