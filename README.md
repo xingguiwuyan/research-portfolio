@@ -1,6 +1,6 @@
 # Research & Valuation Portfolio — SUN Chuanchang
 
-MSc Finance, HKUST (graduating Aug 2027) · seeking **part-time internships, 2–3 days a week** in operations, compliance, settlement support and research · csunaw@connect.ust.hk
+MSc Finance, HKUST (graduating Nov 2027) · seeking **part-time internships, 2–3 days a week** in operations, compliance, settlement support and research · csunaw@connect.ust.hk
 
 **Start here — one-page summary:** [portfolio_summary.pdf](portfolio_summary.pdf)
 
