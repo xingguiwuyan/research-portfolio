@@ -1,13 +1,14 @@
 # Research & Valuation Portfolio — SUN Chuanchang
 
-MSc Finance, HKUST (graduating Nov 2027) · seeking **Shenzhen & Hong Kong finance / FP&A / treasury / operations & compliance internships** (full-time Dec–Jan, **3–4 days/week from Feb**) · csunaw@connect.ust.hk
+MSc Finance, HKUST (graduating Nov 2027) · seeking **Shenzhen & Hong Kong finance / FP&A / corporate treasury / operations internships** (**available immediately, 5 days/week full-time for 3–6 months**) · csunaw@connect.ust.hk
 
 **Start here — one-page summary:** [portfolio_summary.pdf](portfolio_summary.pdf)
 
-Five work samples, built to show analytical output and process discipline rather than coursework: one valuation model, one EV overseas financial comparison, one reconciliation pack, one macro note, and one investment memo. Each one states its own assumptions, so a reader can disagree with a number and see exactly where it came from.
+Six work samples, built to show analytical output and process discipline rather than coursework: one AI/robotics commercialization comp, one EV overseas financial comp, one valuation model, one reconciliation pack, one macro note, and one investment memo. Each one states its own assumptions, so a reader can disagree with a number and see exactly where it came from.
 
 | Work sample | What it shows | Format |
 |---|---|---|
+| [SUN_CC_AI_Robotics_Comp.xlsx](SUN_CC_AI_Robotics_Comp.xlsx) | FY2024 Horizon Robotics (9660.HK) vs. UBTECH (9880.HK) AI chip vs. robotics margin, R&D burn, cash runway & DSO analysis | Excel, 2 sheets |
 | [SUN_CC_EV_Overseas_Comp.xlsx](SUN_CC_EV_Overseas_Comp.xlsx) | FY2024 BYD vs. XPENG overseas revenue mix, gross margin, R&D intensity, cash & receivables comparison | Excel, 2 sheets |
 | [LiNing_2331HK_Valuation_Model.xlsx](LiNing_2331HK_Valuation_Model.xlsx) | 5-year FCFF DCF, WACC build-up, 5×5 sensitivity, trading comparables | Excel, 3 sheets |
 | [SUN_CC_Reconciliation_Sample.xlsx](SUN_CC_Reconciliation_Sample.xlsx) | Bank-to-book reconciliation of 40 transactions: VLOOKUP matching, formula-driven status, exceptions log, in-transit item; four seeded defects traced and resolved | .xlsx with SOP tab |
@@ -45,6 +46,6 @@ Five work samples, built to show analytical output and process discipline rather
 The valuation, macro, and inflation pieces examine how to value and discount cash-flow streams; the EV overseas comparison benchmarks export-driven OEM margins and working capital; and the reconciliation pack demonstrates daily financial control discipline.
 
 ## Notes
-- Data: Public FY2024 company filings (BYD, XPENG, Li Ning), National Bureau of Statistics of China, HKMA, HK GDP by quarter. Peer multiples and forward assumptions are illustrative and editable.
+- Data: Public FY2024 company filings (Horizon Robotics, UBTECH, BYD, XPENG, Li Ning), National Bureau of Statistics of China, HKMA, HK GDP by quarter. Peer multiples and forward assumptions are illustrative and editable.
 - These are portfolio exercises, not investment advice.
 - Contact: csunaw@connect.ust.hk
